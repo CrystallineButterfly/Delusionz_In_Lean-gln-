@@ -2,7 +2,7 @@
 anonymous,\
 Langlands reciprocity, Ramanujan, Selberg, etc. for $\mathrm{GL}_n$ over number fields, algebraicity of $\lambda = 1/4$ Maass forms, grand Riemann, Riemann and automorphy for motives, Fontaine–Mazur for abelian varieties, etc. may be found in [`Challenge.lean`](Challenge.lean). Eclectic fun, too: cusp forms as covers, and play with anabelian reciprocity.
 
-
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 My eternal response to this:
 
